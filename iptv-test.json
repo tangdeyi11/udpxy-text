@@ -1,62 +1,62 @@
 [
     {
-        "URL": "http://116.169.135.187:8088/udp/239.3.1.129:8008",
+        "URL": "http://220.192.3.88:8008/udp/239.3.1.129:8008",
         "Result": "Connection Error Invalid Address",
         "LastDataTimeSeconds": 0.0,
-        "TestTime": "2026-12-05 00:57:50 UTC+08:00+0800"
+        "TestTime": "2026-12-08 12:23:41 UTC+08:00+0800"
     },
     {
-        "URL": "http://116.169.135.181:8088/udp/239.3.1.129:8008",
+        "URL": "http://111.193.232.28:4000/udp/239.3.1.129:8008",
+        "Result": "Connection Error Stream Service Stop",
+        "LastDataTimeSeconds": 0.0,
+        "TestTime": "2026-12-08 12:23:43 UTC+08:00+0800"
+    },
+    {
+        "URL": "http://111.193.237.132:9999/udp/239.3.1.129:8008",
         "Result": "Connection Error Invalid Address",
         "LastDataTimeSeconds": 0.0,
-        "TestTime": "2026-12-05 00:57:53 UTC+08:00+0800"
+        "TestTime": "2026-12-08 12:23:44 UTC+08:00+0800"
     },
     {
-        "URL": "http://111.193.224.155:5000/udp/239.3.1.129:8008",
-        "Result": "Connection Error Invalid Address",
-        "LastDataTimeSeconds": 0.0,
-        "TestTime": "2026-12-05 00:57:53 UTC+08:00+0800"
-    },
-    {
-        "URL": "http://111.193.60.100:8888/udp/239.3.1.129:8008",
-        "Result": "Connection Error Invalid Address",
-        "LastDataTimeSeconds": 0.0,
-        "TestTime": "2026-12-05 00:57:53 UTC+08:00+0800"
-    },
-    {
-        "URL": "http://111.193.232.27:4000/udp/239.3.1.129:8008",
-        "Result": "Connection Error Invalid Address",
-        "LastDataTimeSeconds": 0.0,
-        "TestTime": "2026-12-05 00:57:53 UTC+08:00+0800"
-    },
-    {
-        "URL": "http://111.193.236.179:8888/udp/239.3.1.129:8008",
-        "Result": "Connection Error Invalid Address",
-        "LastDataTimeSeconds": 0.0,
-        "TestTime": "2026-12-05 00:57:53 UTC+08:00+0800"
-    },
-    {
-        "URL": "http://222.129.98.198:8888/udp/239.3.1.129:8008",
+        "URL": "http://114.245.182.210:8188/udp/239.3.1.129:8008",
         "Result": "Connection OK",
         "LastDataTimeSeconds": 10.0,
-        "TestTime": "2026-12-05 00:58:00 UTC+08:00+0800"
+        "TestTime": "2026-12-08 12:23:52 UTC+08:00+0800"
     },
     {
-        "URL": "http://114.254.80.53:7777/udp/239.3.1.129:8008",
+        "URL": "http://221.216.55.97:8188/udp/239.3.1.129:8008",
         "Result": "Connection OK",
         "LastDataTimeSeconds": 10.0,
-        "TestTime": "2026-12-05 00:58:00 UTC+08:00+0800"
+        "TestTime": "2026-12-08 12:23:52 UTC+08:00+0800"
     },
     {
-        "URL": "http://123.122.185.25:6688/udp/239.3.1.129:8008",
+        "URL": "http://114.243.125.63:8188/udp/239.3.1.129:8008",
         "Result": "Connection OK",
         "LastDataTimeSeconds": 10.0,
-        "TestTime": "2026-12-05 00:58:00 UTC+08:00+0800"
+        "TestTime": "2026-12-08 12:23:52 UTC+08:00+0800"
     },
     {
-        "URL": "http://124.64.217.222:8686/udp/239.3.1.129:8008",
+        "URL": "http://114.250.19.252:4022/udp/239.3.1.129:8008",
         "Result": "Connection OK",
         "LastDataTimeSeconds": 10.0,
-        "TestTime": "2026-12-05 00:58:00 UTC+08:00+0800"
+        "TestTime": "2026-12-08 12:23:52 UTC+08:00+0800"
+    },
+    {
+        "URL": "http://123.117.173.7:8118/udp/239.3.1.129:8008",
+        "Result": "Connection OK",
+        "LastDataTimeSeconds": 10.0,
+        "TestTime": "2026-12-08 12:23:52 UTC+08:00+0800"
+    },
+    {
+        "URL": "http://111.196.134.194:20000/udp/239.3.1.129:8008",
+        "Result": "Connection OK",
+        "LastDataTimeSeconds": 10.0,
+        "TestTime": "2026-12-08 12:23:52 UTC+08:00+0800"
+    },
+    {
+        "URL": "http://124.65.1.9:20000/udp/239.3.1.129:8008",
+        "Result": "Connection OK",
+        "LastDataTimeSeconds": 10.0,
+        "TestTime": "2026-12-08 12:23:52 UTC+08:00+0800"
     }
 ]
