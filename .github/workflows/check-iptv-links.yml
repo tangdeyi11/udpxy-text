@@ -6,7 +6,7 @@ permissions:
 on:
   workflow_dispatch:
   schedule:
-    - cron: '15 */1 * * *'
+    - cron: '15 */4 * * *'
 
 jobs:
   test-iptv-stream:
